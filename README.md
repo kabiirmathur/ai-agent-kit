@@ -1,5 +1,7 @@
 # ai-agent-kit
 
+**A tool-calling agent loop that can't run away: step, cost and time limits, schema-checked tools, an allow-list, a loop breaker and a 15-scenario eval harness. 162 tests.**
+
 > **Status:** a proof project. 162 tests pass and 2 are skipped (the two live-API tests, which only run when `GEMINI_API_KEY` or `OPENAI_API_KEY` is set). Run on Node v25.2.1 (macOS) only. Everything is tested with a **scripted mock model**. The Gemini and OpenAI adapters exist but have **NOT been run against the live APIs**. Not used for any client.
 
 A small, tested starting point for the usual "build or fix an AI agent / chatbot with tool calling" jobs: a loop that calls a model, runs the tools it asks for, and stops safely when something goes wrong.
